@@ -5,6 +5,7 @@ Introduction to asynchronous programming in Python using `asyncio`.
 ## Tasks
 
 - `0-basic_async_syntax.py`: implement the coroutine `wait_random(max_delay=10)`. It waits for a random float delay between 0 and `max_delay` seconds, then returns the delay.
+- `1-concurrent_coroutines.py`: coroutine `wait_n(n, max_delay)` that runs `wait_random` `n` times concurrently and returns the delays in ascending order.
 
 ## Requirements
 
