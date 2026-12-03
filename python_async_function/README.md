@@ -8,6 +8,7 @@ Introduction to asynchronous programming in Python using `asyncio`.
 - `1-concurrent_coroutines.py`: coroutine `wait_n(n, max_delay)` that runs `wait_random` `n` times concurrently and returns the delays in ascending order.
 - `2-measure_runtime.py`: function `measure_time(n, max_delay)` that measures the total runtime of `wait_n` and returns the average time per coroutine.
 - `3-tasks.py`: regular function `task_wait_random(max_delay)` that returns an `asyncio.Task` wrapping `wait_random`.
+- `4-tasks.py`: coroutine `task_wait_n(n, max_delay)` that runs `task_wait_random` `n` times and returns the delays in ascending order.
 
 ## Requirements
 
