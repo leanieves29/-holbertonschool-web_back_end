@@ -1,0 +1,14 @@
+# Python - Async Comprehension
+
+Asynchronous generators and comprehensions in Python using `asyncio`.
+
+## Tasks
+
+- `0-async_generator.py`: Implement the asynchronous generator `async_generator()`. It waits one second and yields a random number between 0 and 10 ten times.
+
+## Requirements
+
+- Python 3.8 on Ubuntu 20.04 LTS
+- `pycodestyle` 2.5.x style
+- All functions must be type-annotated and documented.
+- All files must be executable and end with a newline.
