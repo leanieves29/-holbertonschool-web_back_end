@@ -1,0 +1,14 @@
+# Python - Async Function
+
+Introduction to asynchronous programming in Python using `asyncio`.
+
+## Tasks
+
+- `0-basic_async_syntax.py`: implement the coroutine `wait_random(max_delay=10)`. It waits for a random float delay between 0 and `max_delay` seconds, then returns the delay.
+
+## Requirements
+
+- Python 3.8 on Ubuntu 20.04 LTS
+- `pycodestyle` 2.5.x style
+- All functions must be type-annotated and documented
+- All files must be executable and end with a newline
