@@ -1,16 +1,32 @@
 # Python - Async Comprehension
 
-Asynchronous generators and comprehensions in Python using `asyncio`.
+Asynchronous generators and async comprehensions in Python, run concurrently with `asyncio.gather`.
 
-## Tasks
+## Project
 
-- `0-async_generator.py`: Implement the asynchronous generator `async_generator()`. It waits one second and yields a random number between 0 and 10 ten times.
-- `1-async_comprehension.py`: coroutine `async_comprehension()` that uses an async comprehension over `async_generator` to collect and return ten random numbers.
-- `2-measure_runtime.py`: coroutine `measure_runtime()` that runs `async_comprehension` four times in parallel with `asyncio.gather` and returns the total runtime.
+- **Program:** Holberton School, Full-Stack Software Engineering
+- **Topic:** Async generators, async comprehensions and concurrency
+- **Tools used:** Python 3.8, `asyncio`, `random`, `time`, `pycodestyle`
 
-## Requirements
+## Files
 
-- Python 3.8 on Ubuntu 20.04 LTS
-- `pycodestyle` 2.5.x style
-- All functions must be type-annotated and documented.
-- All files must be executable and end with a newline.
+| File | Description |
+| --- | --- |
+| [README.md](./README.md) | Overview of this project |
+| [0-async_generator.py](./0-async_generator.py) | `async_generator` yields ten random numbers, one second apart |
+| [1-async_comprehension.py](./1-async_comprehension.py) | `async_comprehension` collects the ten numbers into a list |
+| [2-measure_runtime.py](./2-measure_runtime.py) | `measure_runtime` times four comprehensions run together |
+
+## Usage
+
+Run these from this folder. Each takes about 10 seconds:
+
+```bash
+python3 -c "import asyncio; print(asyncio.run(__import__('1-async_comprehension').async_comprehension()))"
+python3 -c "import asyncio; print(asyncio.run(__import__('2-measure_runtime').measure_runtime()))"
+```
+
+## Author
+
+**Lea** · [GitHub: leanieves29](https://github.com/leanieves29)
+Holberton School · Full-Stack Software Engineering
